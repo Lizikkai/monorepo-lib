@@ -1,0 +1,23 @@
+node_modules
+**/node_modules
+
+dist
+**/dist
+
+coverage
+**/coverage
+
+.vscode
+**/.vscode
+
+pnpm-lock.yaml
+**/.pnpm-store
+
+**/*.min.*
+
+# Vite/TS build artifacts
+**/*.tsbuildinfo
+
+# generated
+**/auto-imports.d.ts
+**/components.d.ts

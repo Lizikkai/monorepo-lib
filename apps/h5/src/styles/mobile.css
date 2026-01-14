@@ -1,0 +1,70 @@
+:root {
+  --app-max-width: 540px;
+  --bg: #f6f7f9;
+  --card: #ffffff;
+  --text: #111827;
+  --muted: #6b7280;
+  --primary: #1677ff;
+
+  --radius: 12px;
+  --shadow: 0 8px 30px rgba(17, 24, 39, 0.08);
+
+  --header-h: 48px;
+  --tabbar-h: 56px;
+
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+body {
+  font-family:
+    system-ui,
+    -apple-system,
+    Segoe UI,
+    Roboto,
+    Helvetica,
+    Arial,
+    'Apple Color Emoji',
+    'Segoe UI Emoji';
+  color: var(--text);
+  background: var(--bg);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Center the phone canvas on desktop, but keep the UI mobile-first. */
+#app {
+  min-height: calc(var(--vh, 1vh) * 100);
+  width: 100%;
+  max-width: var(--app-max-width);
+  margin: 0 auto;
+  background: var(--bg);
+}
+
+@media (min-width: 768px) {
+  body {
+    background:
+      radial-gradient(1200px 600px at 50% 0%, rgba(22, 119, 255, 0.15), transparent 60%), var(--bg);
+  }
+
+  #app {
+    margin: 20px auto;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: var(--shadow);
+  }
+}
+
+.safe-top {
+  padding-top: var(--safe-top);
+}
+
+.safe-bottom {
+  padding-bottom: var(--safe-bottom);
+}

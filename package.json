@@ -1,0 +1,27 @@
+{
+  "name": "monorepo-vue",
+  "private": true,
+  "packageManager": "pnpm@9.15.0",
+  "prettier": "@repo/prettier-config",
+  "scripts": {
+    "dev": "pnpm -C apps/web dev",
+    "build": "pnpm -r build",
+    "lint": "pnpm -r lint",
+    "typecheck": "pnpm -r typecheck",
+    "format": "prettier --cache --write .",
+    "format:check": "prettier --cache --check .",
+    "commitlint": "commitlint --from HEAD~1 --to HEAD",
+    "commitlint:edit": "commitlint --edit",
+    "prepare": "husky install",
+    "clean:cache": "rimraf node_modules/.cache/ && rimraf node_modules/.vite",
+    "clean:lib": "rimraf node_modules"
+  },
+  "devDependencies": {
+    "@commitlint/cli": "^19.6.0",
+    "@repo/commitlint-config": "workspace:*",
+    "@repo/prettier-config": "workspace:*",
+    "husky": "^9.1.7",
+    "prettier": "^3.3.3",
+    "typescript": "^5.6.3"
+  }
+}

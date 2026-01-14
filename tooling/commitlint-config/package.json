@@ -1,0 +1,10 @@
+{
+  "name": "@repo/commitlint-config",
+  "version": "0.0.0",
+  "private": true,
+  "type": "commonjs",
+  "main": "./index.cjs",
+  "dependencies": {
+    "@commitlint/config-conventional": "^19.6.0"
+  }
+}
